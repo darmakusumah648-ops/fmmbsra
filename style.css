@@ -1,0 +1,122 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+    padding-bottom: 20px;
+}
+
+.container-navbar {
+    background-color: rgb(5, 53, 46);
+    width: 100%;
+    height: 10vh;
+    
+}
+
+.ul-navbar {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.li-navbar {
+    color: rgb(248, 248, 248);
+    font-size: 35px;
+    padding: 10px;
+    margin: 10px;
+    list-style-type: none;
+}
+
+.li-navbar:hover {
+    background-color: rgb(0, 132, 255);
+    transition-delay: .3s;
+    transition: .3s ease-in-out;
+    border-radius: 90px;
+}
+
+.a-navbar {
+    color: white;
+    text-decoration: none;
+    font-weight: 900;
+}
+
+.container-content {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.a-content {
+    width: 720px;
+    height: 480px;
+    color: black;
+    font-weight: 700;
+    font-style: initial;
+    text-decoration: none;
+    font-size: 35px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 80px;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+}
+
+.b-content {
+    width: 100%;
+    height: 100%;
+    color: black;
+    font-weight: 700;
+    font-style: initial;
+    text-decoration: none;
+    font-size: 35px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 80px;
+    flex: 1;
+}
+
+.img-content {
+    width: 50%;
+    height: 50%;
+}
+
+.img-content2 {
+    width: 100%;
+    height: auto;
+}
+.container-footer {
+  height: 10vh;  
+  background-color: rgb(0, 60, 128);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 15px;
+  border-radius: 20px 20px 0 0;
+  min-height: 100;
+}
+
+.h1-footer {
+  font-size: 40px;
+}
